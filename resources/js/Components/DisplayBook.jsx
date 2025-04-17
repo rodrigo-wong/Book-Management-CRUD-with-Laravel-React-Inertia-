@@ -1,4 +1,3 @@
-// resources/js/components/DisplayBook.jsx
 import React from 'react';
 
 const DisplayBook = ({ title, author, price }) => {
